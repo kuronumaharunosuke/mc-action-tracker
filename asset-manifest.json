@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/mc-action-tracker/static/css/main.e6c13ad2.css",
+    "main.js": "/mc-action-tracker/static/js/main.925141ac.js",
+    "static/js/453.57a8fb22.chunk.js": "/mc-action-tracker/static/js/453.57a8fb22.chunk.js",
+    "index.html": "/mc-action-tracker/index.html",
+    "main.e6c13ad2.css.map": "/mc-action-tracker/static/css/main.e6c13ad2.css.map",
+    "main.925141ac.js.map": "/mc-action-tracker/static/js/main.925141ac.js.map",
+    "453.57a8fb22.chunk.js.map": "/mc-action-tracker/static/js/453.57a8fb22.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.925141ac.js"
+  ]
+}
